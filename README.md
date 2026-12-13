@@ -1,7 +1,7 @@
 <h1 
   data-importer="text" 
   align="left"
-  >Hello World 👋, I'm OsvaldoZunniga, & I am a Junior Dev, from Costa Rica. 
+  >Hello World 👋, I'm OsvaldoZunniga, & I am a Full-Stack Dev, from Costa Rica. 
   <a> 
     <img src="https://komarev.com/ghpvc/?username=osvaldozunniga&label=Profile%20views&color=0e75b6&style=flat" alt="osvaldozunniga" /> 
   </a>
@@ -20,7 +20,11 @@
 
 ###
 
-<p data-importer="text" align="left">🌱 I’m currently learning <strong>Vue + Express.JS + NOSQL</strong><br><br>💬 Ask me about Laravel, Bootstrap, Java, C# & RDBMS<br><br>📫 How to reach me net.dev.zunniga@gmail.com</p>
+<p data-importer="text" align="left">
+  🌱 I’m currently leveling up in <strong>Spring Boot & Vue/Nuxt</strong>, and exploring <strong>Web Scraping with Node.js</strong><br><br>
+  💬 Ask me about <strong>Node.js, Express.js, Laravel, Java, C# & SQL/NoSQL</strong><br><br>
+  📫 How to reach me <a href="mailto:net.dev.zunniga@gmail.com">net.dev.zunniga@gmail.com</a>
+</p>
 
 
 ###
